@@ -506,7 +506,7 @@
   "durationMs": 71566,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110069786415968754/video.mp4",
   "promptShared": false,
-  "featured": 2,
+  "featured": 3,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110069786415968754/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110069786415968754"
  },
@@ -1893,24 +1893,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110345007588688284"
  },
  {
-  "id": "2110347938547511362",
-  "title": "Visual comparison between Gemini 4 Argon and Opus 5.5",
-  "title_zh": "Gemini 4 Argon 与 Opus 5.5 生成效果对比",
-  "category": "comparison",
-  "author": {
-   "handle": "0xbenderxbt",
-   "name": "Bender ( Rebirth arc )"
-  },
-  "postUrl": "https://x.com/0xbenderxbt/status/2110347938547511362",
-  "createdAt": "2026-10-14T12:32:11.000Z",
-  "durationMs": 17233,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110347938547511362/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110347938547511362/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110347938547511362"
- },
- {
   "id": "2110355993255366802",
   "title": "Cinematic 3D animation from a single idea",
   "title_zh": "单提示词生成的电影级三维动画",
@@ -2549,24 +2531,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110609385546547532"
  },
  {
-  "id": "2110627037266477497",
-  "title": "Gothic Victorian carriage 3D website refactored by AI",
-  "title_zh": "由AI全自动重构的哥特维多利亚马车3D网页",
-  "category": "3d-scene",
-  "author": {
-   "handle": "thebuggeddev",
-   "name": "The Bugged Dev"
-  },
-  "postUrl": "https://x.com/thebuggeddev/status/2110627037266477497",
-  "createdAt": "2026-10-15T07:01:13.000Z",
-  "durationMs": 38253,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110627037266477497/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110627037266477497/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110627037266477497"
- },
- {
   "id": "2110630220504175063",
   "title": "Cinematic animation comparison between Gemini 4 Argon and Opus 5.5",
   "title_zh": "Gemini 4 Argon与Opus 5.5电影质感动画对比",
@@ -2894,24 +2858,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110792641277198383/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110792641277198383"
- },
- {
-  "id": "2110800755804242409",
-  "title": "Document turned into animated chapters in Google Argon",
-  "title_zh": "通过Google Argon将文档转为动画章节",
-  "category": "ui-demo",
-  "author": {
-   "handle": "0xSpikez",
-   "name": "Spikez 99.9%"
-  },
-  "postUrl": "https://x.com/0xSpikez/status/2110800755804242409",
-  "createdAt": "2026-10-15T18:31:31.000Z",
-  "durationMs": 18433,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110800755804242409/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110800755804242409/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110800755804242409"
  },
  {
   "id": "2110803894028960087",
@@ -7018,7 +6964,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126145225965863286/video.mp4",
   "promptShared": false,
-  "featured": 3,
+  "featured": 2,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126145225965863286/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2126145225965863286"
  },
@@ -7223,6 +7169,42 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2126538306292720039"
  },
  {
+  "id": "2126560362988527728",
+  "title": "Generating a playable video game from video input",
+  "title_zh": "通过视频输入生成可玩游戏",
+  "category": "game",
+  "author": {
+   "handle": "thebuggeddev",
+   "name": "The Bugged Dev"
+  },
+  "postUrl": "https://x.com/thebuggeddev/status/2126560362988527728",
+  "createdAt": "2026-11-28T06:14:34.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126560362988527728/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126560362988527728/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2126560362988527728"
+ },
+ {
+  "id": "2126696808122364004",
+  "title": "Motion design with 3D camera moves and typography",
+  "title_zh": "带有3D运镜与动态文字的动效设计",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "Argona0x",
+   "name": "Argona"
+  },
+  "postUrl": "https://x.com/Argona0x/status/2126696808122364004",
+  "createdAt": "2026-11-28T15:16:45.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126696808122364004/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126696808122364004/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2126696808122364004"
+ },
+ {
   "id": "2126726176810971635",
   "title": "Cinematic trailer created with 3D animation",
   "title_zh": "使用 3D 动画制作的电影感预告片",
@@ -7276,5 +7258,23 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126744146434269381/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2126744146434269381"
+ },
+ {
+  "id": "2126754764008362395",
+  "title": "Rebuilding a Polymarket trading system",
+  "title_zh": "重建Polymarket交易系统",
+  "category": "data-viz",
+  "author": {
+   "handle": "0xGull",
+   "name": "Gull"
+  },
+  "postUrl": "https://x.com/0xGull/status/2126754764008362395",
+  "createdAt": "2026-11-28T19:07:03.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126754764008362395/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126754764008362395/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2126754764008362395"
  }
 ]
