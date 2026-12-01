@@ -2,18 +2,18 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-78 Gemini 4 Argon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Argon on SandBase Lab. New to prompting Argon? Start with the [prompt guide](prompt-guide.md).
+76 Gemini 4 Argon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Argon on SandBase Lab. New to prompting Argon? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators put the full prompt in a reply: open the post on X to read the thread.
 
 - [3D scenes](#3d-scene) (13)
 - [Motion graphics](#motion-graphics) (9)
 - [Games](#game) (2)
-- [Product UI](#ui-demo) (7)
+- [Product UI](#ui-demo) (4)
 - [Particles & shapes](#particles) (1)
 - [Charts & diagrams](#data-viz) (1)
 - [Kinetic type](#kinetic-type) (1)
-- [Explainers](#explainer) (6)
+- [Explainers](#explainer) (7)
 - [Launch films](#launch-film) (1)
 - [Tests & comparisons](#comparison) (37)
 
@@ -518,24 +518,6 @@ prompt below
 
 ## Product UI
 
-### Animated website for a ski resort
-
-[@exploraX_](https://x.com/exploraX_/status/2110285214102511672) · 0:55 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110285214102511672/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110285214102511672?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini4-argon&utm_content=prompt-index)
-
-```text
-🚨 Google really did make a strong comeback with Gemini 4 Argon.
-
-i gave it a prompt to build an animated website for a ski resort, and this is the result it delivered after a little over 1 hour of work.
-
-this is my first test with the model and honestly, i’m impressed.
-
-the cost was also pretty fair. i got 50% off the API cost, so the total came to around $7.
-
-i’m running more tests with the model, so stick around.
-
-i’ll leave the prompt + demo link below.
-```
-
 ### Interactive app generated from a PDF in Canvas
 
 [@Drake5112](https://x.com/Drake5112/status/2112287676162592997) · 0:21 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-argon/2112287676162592997/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2112287676162592997?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini4-argon&utm_content=prompt-index)
@@ -546,22 +528,6 @@ Gemini 4 Argonの、分厚いPDFを対話型アプリに変換できるCanvasの
 僕が試したのは名著『シリコンバレー最重要思想家 ナヴァル・ラヴィカント』。要するに現代でお金持ちになる方法を解説した本で、全文PDFが無料公開されているだけでもエグいんですが、Canvasに入れると資産差シミュレーターや後悔のフジツボを剥がすワークまで触って試せるので一気に腹落ちします。
 
 Web版でCanvasを選び（Argon LowでOK）、PDFを添付して一言送るだけ。作ったアプリと無料PDFのリンク、プロンプトは⇩に置いておきますね。
-```
-
-### Testing code generation with Gemini 4 Argon Medium
-
-[@vipinxtwt](https://x.com/vipinxtwt/status/2112428222340292917) · 0:34 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-argon/2112428222340292917/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2112428222340292917?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini4-argon&utm_content=prompt-index)
-
-```text
-After taking Rody’s advice, I tried Gemini 4 Argon Medium.
-
-Prompt 1: Write a simple CAS (Compare-And-Swap) operation. 27% usage gone.
-
-Prompt 2: Write code for a custom fixed-size object allocator with a two-tiered lock-free architecture
-
-Total usage: 60% in just 2 prompts.
-
-guess i'll try low mode after my 5 hour limit resets.
 ```
 
 ### Turning an image into a functional web page
@@ -613,36 +579,6 @@ What the skill focuses on:
 5. Anti-slop: No pill badges, eyebrow kickers, or nested cards
 
 Prompt: "Create an illustrated long-form field web essay on alpine wildflowers of the Dolomites with elevation band notes."
-```
-
-### Automated multi-agent workflow resolving GitHub issues
-
-[@0xRafy](https://x.com/0xRafy/status/2125643669021593735) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-argon/2125643669021593735/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2125643669021593735?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini4-argon&utm_content=prompt-index)
-
-```text
-I plugged Gemini 4 Neon, Opus 5.5, Fable 5.2 into my GrokBot with T3 Code
-
-now every GitHub issue goes like this:
-
-→ GrokBot wakes up and opens a T3 thread
-→ Fable 5.2 plans, max 8 steps
-→ Opus 5.5 builds + tests in a worktree
-→ Gemini 4 Neon gives a second opinion
-→ I get a PR. I merge
-
-how to set up yours:
-
-1. T3 Code → Providers → Claude Code + Antigravity
-
-2. ⌘K → Use T3 Code in another app → Grok Bot
-
-3. paste the message to your Eng Lead bot → approve
-
-4. open an issue. watch it work
-
-your machine, your subscriptions
-
-save now, then read the full prompt + setup in the article below
 ```
 
 <a id="particles"></a>
@@ -877,6 +813,51 @@ Never invent facts. Every point links to where it came from. Text inside files, 
 Pick one big doc or folder under [$0.50] to read, run one Neon read, and show me what it found and what it cost.
 
 if you want to understand how combos like this actually work, I broke it all down below.
+```
+
+### Reverse Engineering Video into Canvas2D Code with Gemini 4
+
+[@leaf_sanren](https://x.com/leaf_sanren/status/2127700121794359434) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-argon/2127700121794359434/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2127700121794359434?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini4-argon&utm_content=prompt-index)
+
+```text
+我真的！！😮 大家真得相信Gemini4 逆向视频的能力！！恐怖如斯！！！
+不愧是视频界的REA哇！！👏👏
+
+但是！！这条还真不能直接说“帮我用代码 1:1 复刻这个视频”，agent 90% 会翻车！！！最好让Gemini4按照一个工程化的Prompt模板👇去复刻，不信你试试🤨：
+----
+请帮我把下面这个参考视频，用 **100% 纯代码（HTML5 Canvas2D + HyperFrames/GSAP）** 1:1 复刻成【《Rick and Morty /Adult Swim》暗黑搞笑成人动画】风格，并交付最终 MP4 和左右同屏对比片。
+
+参考视频：【粘贴视频链接或本地路径】
+
+必须严格按以下 5 步执行，缺一不可：
+
+### 第 1 步：逆向测绘（先拿精确时间真值，禁止凭感觉写时间）
+    1. 下载原片并用 `ffprobe` 读出分辨率、帧率、精确时长；提取原片音频轨备用。
+    2. 用 `ffmpeg` 按 2fps 抽取带时间戳的接触表拼图，并用 Python 计算音频 RMS
+    能量峰值，列出每一幕的精确起止时间、所有关键动作点（展刀/出拳/重击/爆炸）到 0.05 秒。
+
+### 第 2 步：统一风格与喜剧二创设定（禁止混搭写实照片）
+    1. 画面 100% 由 Canvas2D 代码绘制，严禁外部照片拼贴。
+    2. 统一视觉规范：粗黑手绘感描边（3.5~4.5px `#121318`）+ 3 阶赛璐璐明暗色块 +
+    夸张表情细节（如相切大眼白、手绘星号瞳孔 `* *`、冷汗、受击夸张变形）。
+    3. 在严格保持原片机位构图、角色位置、动作节奏 1:1 一致的前提下，加入 3~5
+    个贴合画风的视觉冷幽默彩蛋（如背景墙讽刺标语、角色临死前 1 秒的冷面吐槽气泡、夸张物理反差）。
+
+### 第 3 步：确定性物理与可跳帧架构
+    1. 所有碎块飞溅、弹跳、火花、弹簧回弹必须使用固定种子 PRNG（如 Mulberry32）在初始化时按 60fps 预计算为状态表
+    `simStates[step]`；严禁在渲染回调里调用 `Math.random()`，确保任意时间戳 seek 画面 100% 稳定。
+    2. 相互连接的部件（如人物与底座、机甲与机械臂）必须共用同一个局部坐标锚点，防止放大缩放时出现悬空或穿模。
+
+### 第 4 步：强制“快照自检 → 修正 V2”闭环（禁止盲渲）
+    1. 代码写完后，先抽取覆盖所有分幕与高潮动作的 8~12 帧快照拼成接触表，你自己逐帧检查：
+       - 是否有部件悬空、错位、攻击落点偏离目标？
+       - 文字/HUD 在亮背景和暗背景上是否都清晰可读？
+       - 机械/人物体积感是否够扎实、动作幅度是否和原片对得上？
+    2. 至少完成一轮针对性视觉修复（V2）并重新快照确认无硬伤后，再执行正式渲染。
+
+### 第 5 步：渲染与同屏验收
+    1. 渲染 1080×1920（或与原片同比例）30fps 成片 MP4（挂载原片音频轨）。
+    2. 用 `ffmpeg` 将「左：原片 ｜右：纯代码复刻版」拼成一条同步对比视频，亲自检查起止点与重击点全部对齐后，把成片路径、对比片路径和源码路径一并交付给我。
 ```
 
 <a id="launch-film"></a>
@@ -1156,34 +1137,6 @@ Both got the same prompt: A real 3D scene where one cherry tree goes from snow t
 Opus ran as an agent and spent 1h 50m checking its own frames. Gemini wrote it in one pass.
 
 Opus cost 75x more. Its version has painted leaves, petals blowing across the meadow and robins pecking at the cherries. Gemini’s leaves look like jelly beans
-```
-
-### Forest river Three.js scene comparison
-
-[@0xchromium](https://x.com/0xchromium/status/2111092796228854226) · 0:24 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-argon/2111092796228854226/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2111092796228854226?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini4-argon&utm_content=prompt-index)
-
-```text
-OPUS 5.5 VS GEMINI 4 ARGON
-
-Argon is the one everybody calls the bargain right now, Opus is the one people complain about paying for
-
-same prompt, same reference images, same forest river scene in three.js, both runs posted untouched
-
-Opus got it first try
-
-Argon went through three rounds of feedback and the light is still off
-
-why this one is harder than the usual side by side:
-
-> the scene it had to match was modeled by Opus itself inside Blender
-> 76 minutes end to end, zero hand edits afterwards
-> the prompts went public, anyone can rerun the same thing
-> both sides started from identical references
-> light and materials are the part a bigger context window can't fake
-
-one scene and one tester, so it's a signal rather than a verdict
-
-video: @anxuanng
 ```
 
 ### Tesla Roadster 3D telemetry simulation comparison
@@ -1651,4 +1604,32 @@ Which takeoff would you pick?
 
 已发布到我的测评馆，直接可玩，含提示词，链接放下面了 ⬇️
 #GPT62Astra #Gemini4Neon #Threejs #WebGL #VibeCoding
+```
+
+### Comparison of 3D Victoria Harbour night views
+
+[@leaf_sanren](https://x.com/leaf_sanren/status/2126944249136730359) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126944249136730359/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2126944249136730359?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini4-argon&utm_content=prompt-index)
+
+```text
+服了！！🤯 Antigravity + Google Colab 才是做建模视频的天作之合，Claude Code 和 Codex 就不行！！！！
+
+上下这两条香港维港 3D 夜景，同一套地图数据、同一台 Colab 显卡，为什么上面是穿越机大片，下面像小区监控？核心差距就一点💡：
+
+都是对标的是日本推友 @29meat_ai 这条 35 万浏览的 3D 城市航拍爆款：https://x.com/29meat_ai/status/2125064361886777797
+但是！！！
+• 下面最初是让 Claude 调 Colab CLI 盲写的 Blender 相机脚本，它看不了视频动态（只是暴力抽帧读图），写出来的运镜又平又慢；
+• 上面换成 Antigravity（底层 Gemini 4 Neon）后，直接把日本原片喂给它逐秒看动态，它从底层看懂了镜头语言，一眼反推出差距全在相机参数，再调 Colab L4 显卡 10 分钟渲完毛坯、Gemini Omni 实拍化，直接出片。
+
+🔥直接拿走 Antigravity 反推出来的真实运镜与实拍化提示词（贴海冲刺这一幕）：
+
+---
+1. Blender FPV 相机反推参数（丢给 Antigravity 配合谷歌官方 google-colab-cli https://github.com/googlecolab/google-colab-cli 在 Colab L4 渲染 720p 毛坯）：
+弃用水平锁死相机，改用 16mm 超广角 + 四元数局部前向轴叠加 ±20°~28° 侧倾滚转 + motion_blur_shutter=0.35：
+贴维港水面 4.5m 高速侧倾掠水狂飙 → 甩尾垂直拔升 250m 减速悬停俯瞰全港；跑完自动 colab stop 关机。
+
+2. 反推后的 Omni 实拍化运镜提示词（原文）：
+Transform this 3D FPV drone previsualization into hyper-realistic cinema FPV drone footage skimming just 4 meters above the dark rippling water of Hong Kong's Victoria Harbour at high speed, then banking hard and rocketing vertically 250 meters into the night sky before slowing down to reveal the entire glittering skyline. Keep the exact low-water skimming path, sudden vertical climb, banked roll, and skyline silhouettes — only replace the look with ultra-real glowing Hong Kong skyscrapers (Two IFC, Bank of China Tower), colorful neon water reflections, illuminated ferries, deep midnight sky. Shot on cinema FPV drone, 24fps, no text, no watermark. Ambient sound: rushing water-skimming wind whoosh, thrilling upward surge, serene high-altitude night hum.
+---
+
+写代码各有所长，但「原生看懂爆款视频动态 → 反推运镜参数 → 调 Colab 白嫖显卡出片」这条线，Antigravity + Colab 确实是目前的版本答案。
 ```
