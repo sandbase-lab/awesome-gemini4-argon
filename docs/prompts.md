@@ -6,7 +6,7 @@ English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../R
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators put the full prompt in a reply: open the post on X to read the thread.
 
-- [3D scenes](#3d-scene) (13)
+- [3D scenes](#3d-scene) (14)
 - [Motion graphics](#motion-graphics) (9)
 - [Games](#game) (2)
 - [Product UI](#ui-demo) (4)
@@ -15,7 +15,7 @@ Each entry quotes the creator's post as published on X, where the prompt is shar
 - [Kinetic type](#kinetic-type) (1)
 - [Explainers](#explainer) (7)
 - [Launch films](#launch-film) (1)
-- [Tests & comparisons](#comparison) (37)
+- [Tests & comparisons](#comparison) (36)
 
 <a id="3d-scene"></a>
 
@@ -320,6 +320,49 @@ The prompt is below. Run it before you send a deposit.
 - 全てのテキストにひらがな・ふりがなを記載。
 - タッチ操作（ピンチズーム、スワイプ回転）に最適化。
 - 「まとめ」ボタン: 「なぜ夏にオリオン座が見えないの？」「昼間にも星はあるの？」の図解解説ポップアップ。
+```
+
+### A 3D arm muscle simulator in Three.js
+
+[@DaysHakuba](https://x.com/DaysHakuba/status/2127708126736740509) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-argon/2127708126736740509/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2127708126736740509?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini4-argon&utm_content=prompt-index)
+
+```text
+#Gemini4 で作るシュミレーター
+4年理科「人の体のつくりと運動（3D腕の筋肉の収縮・弛緩と骨・腱の連動メカニズム）」
+
+#プロンプト
+あなたは小学校理科教育に精通したシニアフロントエンドエンジニア兼3Dグラフィックス・スペシャリストです。
+小学校4年生理科「人の体のつくりと運動」の単元で、児童が1人1台端末（Chromebook等）を使って「腕を曲げ伸ばしするときの骨・関節・筋肉・けんの立体的なつながり」「内側の筋肉（ちからこぶ側）と外側の筋肉がペアで交互に『ちぢむ（太く短くなる）』『ゆるむ（細長くなる）』しくみ」「筋肉は引く力しか出せないこと」を直感的に探究できる、Three.jsを用いた高品質な3D腕・筋肉シミュレーターをHTML/CSS/JavaScript（単一ファイル完結）で作成してください。
+
+【対象】小学校4年生児童
+【技術仕様】
+- Three.js（r128安定版）: https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js
+- OrbitControls: https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js
+- WebGLRenderer（antialias: true、devicePixelRatio最適化、shadowMap.enabled = true）。
+- 半透明に切り替え可能な腕の皮膚シルエット（MeshPhysicalMaterial: transmission: 0.75, opacity切り替え）、象牙色の立体骨（上腕骨・前腕の2本の骨・手骨）、白い腱、ボリュームが滑らかに変形する立体筋肉メッシュ。
+- 外部画像不使用、Three.js標準ジオメトリとプロシージャルマテリアルのみで完結。
+
+【3Dモデル・視覚表現】
+1. 3D人間の右腕モデル（肩〜手先）:
+   - 【骨格】: 肩甲骨の一部、上腕骨（太い1本）、肘の蝶番関節、前腕の2本の骨（橈骨・尺骨）、手のひらと指の骨。
+   - 【内側の筋肉（ちからこぶ側／上腕二頭筋）】＆【外側の筋肉（裏側／上腕三頭筋）】:
+     * 筋肉の両端が白い「けん」になって関節をまたぎ、前腕の骨に結びついている。
+     * 腕の曲げ角度（0°〜140°）に応じて、筋肉のメッシュがリアルタイムにスケール変形（体積一定：長さが縮むと太さがグッと太く膨らみ、伸びると細長くなる！）。
+2. 色分け＆力の矢印ガイド（ちぢむ＝赤・引く力 / ゆるむ＝青）:
+   - 「はたらきを色でみる」ONにすると:
+     * 腕を曲げる動作中: 内側の筋肉が赤く光って太く縮み、「骨を引っぱる白い矢印」がけんの上に出現！一方、外側の筋肉は青色で細長くリラックス。
+     * 腕を伸ばす動作中: 外側の筋肉が赤く光って縮み、肘の後ろの骨を引っ張って腕を伸ばす！一方、内側の筋肉は青色でリラックス。
+3. ダンベル（おもりを持ち上げる）負荷テスト:
+   - 「ダンベル（1kg / 5kg）を持つ」トグルをONにすると、手首に立体ダンベルが出現！より強い力で支えるため、ちからこぶの筋肉がさらに大きく赤く盛り上がるリアルな演出！
+
+【操作ロジック＆UI/UX】
+- ヘッダー: タイトル「ちからこぶのひみつ！3Dうでの筋肉シミュレーター」
+- 右側パネル: 現在の肘の角度（°）、内側の筋肉の状態（「ちぢんで太い」「ゆるんで細い」）、外側の筋肉の状態、かたさメーター。
+- カメラ視点プリセットボタン: 「腕全体3Dビュー」「内側（ちからこぶ）ズーム」「外側（うら側）ズーム」「ひじ関節・けん接続ズーム」
+- コントロールパネル:
+  * 「うでをまげる / のばす」スライダー（0° 〜 140°）＆「まげ伸ばし自動アニメ」ボタン。
+  * 「ひふをすき通らせる（透視）」ON/OFF、「ちぢむ・ゆるむ色分け」ON/OFF、「けん・骨のラベル」ON/OFF、「ダンベルを持つ」トグル、「リセット」ボタン。
+- 全テキストふりがな対応、タッチ操作最適化、「まとめ」ポップアップ（「筋肉は『ちぢむ（引く）』しかできない！」「だから表とウラがペアになっているよ！」）。
 ```
 
 <a id="motion-graphics"></a>
@@ -1278,32 +1321,6 @@ Opus won. Argon was 45× cheaper.
 My scores at the end. Was it worth it?
 
 All three models are on
-```
-
-### Night street generation comparison between models
-
-[@buzzhive_ai](https://x.com/buzzhive_ai/status/2115477404156076511) · 0:15 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-argon/2115477404156076511/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2115477404156076511?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini4-argon&utm_content=prompt-index)
-
-```text
-Look up.
-
-Gemini 4 Argon built this night street in 2 minutes for 9 cents.
-
-Claude Opus 5.5 ran 39 minutes and cost $4.84 - about 53x more.
-
-One brief for both: an old street with paper lanterns, cherry blossoms and wet stones.
-
-Above Opus there is sky. A moon comes out around 0:07, with mist far down the road.
-
-Above Gemini there is no sky in any frame. Its cherry trees merge into one low-poly red ceiling, and the street reads like a tunnel.
-
-Opus petals are pink and fly past the camera the whole clip. Gemini has a few tiny specks.
-
-Opus slips too: a black first second, and at 0:08 a thick branch cuts across the top of the frame.
-
-Now look down.
-
-Both got the wet stones. Gemini does them well - glowing paper windows reflected red in the floor, for 9 cents.
 ```
 
 ### Rubik's cube made of jelly across four models

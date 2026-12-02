@@ -4093,25 +4093,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2115425928503550344"
  },
  {
-  "id": "2115477404156076511",
-  "title": "Night street generation comparison between models",
-  "title_zh": "模型生成夜间街景对比",
-  "category": "comparison",
-  "author": {
-   "handle": "buzzhive_ai",
-   "name": "Buzz"
-  },
-  "postUrl": "https://x.com/buzzhive_ai/status/2115477404156076511",
-  "createdAt": "2026-10-28T16:14:51.000Z",
-  "durationMs": 15000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2115477404156076511/video.mp4",
-  "promptShared": true,
-  "promptText": "Look up.\n\nGemini 4 Argon built this night street in 2 minutes for 9 cents.\n\nClaude Opus 5.5 ran 39 minutes and cost $4.84 - about 53x more.\n\nOne brief for both: an old street with paper lanterns, cherry blossoms and wet stones.\n\nAbove Opus there is sky. A moon comes out around 0:07, with mist far down the road.\n\nAbove Gemini there is no sky in any frame. Its cherry trees merge into one low-poly red ceiling, and the street reads like a tunnel.\n\nOpus petals are pink and fly past the camera the whole clip. Gemini has a few tiny specks.\n\nOpus slips too: a black first second, and at 0:08 a thick branch cuts across the top of the frame.\n\nNow look down.\n\nBoth got the wet stones. Gemini does them well - glowing paper windows reflected red in the floor, for 9 cents.",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2115477404156076511/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2115477404156076511"
- },
- {
   "id": "2115482217342443658",
   "title": "Euro Truck Simulator recreation comparison",
   "title_zh": "欧洲卡车模拟游戏复刻效果对比",
@@ -4384,24 +4365,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2116991975169880277"
  },
  {
-  "id": "2117309807120261172",
-  "title": "Origami style animated video with Gemini Argon",
-  "title_zh": "使用 Gemini Argon 生成的折纸风格动画",
-  "category": "motion-graphics",
-  "author": {
-   "handle": "anuragdotdev",
-   "name": "Anurag Jha"
-  },
-  "postUrl": "https://x.com/anuragdotdev/status/2117309807120261172",
-  "createdAt": "2026-11-02T17:36:10.000Z",
-  "durationMs": 10026,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2117309807120261172/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2117309807120261172/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2117309807120261172"
- },
- {
   "id": "2117332916854501753",
   "title": "How input token caching works in practice",
   "title_zh": "输入令牌缓存机制的实际运作演示",
@@ -4418,24 +4381,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2117332916854501753/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2117332916854501753"
- },
- {
-  "id": "2117417604101157204",
-  "title": "StageFlow camera blocking and cinematography demonstration",
-  "title_zh": "StageFlow运镜与场面调度演示",
-  "category": "3d-scene",
-  "author": {
-   "handle": "tarumainfo",
-   "name": "taruma sakti"
-  },
-  "postUrl": "https://x.com/tarumainfo/status/2117417604101157204",
-  "createdAt": "2026-11-03T00:44:31.000Z",
-  "durationMs": 69333,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2117417604101157204/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2117417604101157204/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2117417604101157204"
  },
  {
   "id": "2117463779315462501",
@@ -5969,24 +5914,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2124435220929867952"
  },
  {
-  "id": "2124447236927188994",
-  "title": "A pelican riding a bicycle in Three.js",
-  "title_zh": "Three.js纯代码渲染的鹈鹕骑自行车",
-  "category": "3d-scene",
-  "author": {
-   "handle": "xiangning0",
-   "name": "相宁"
-  },
-  "postUrl": "https://x.com/xiangning0/status/2124447236927188994",
-  "createdAt": "2026-11-22T10:17:46.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2124447236927188994/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2124447236927188994/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2124447236927188994"
- },
- {
   "id": "2124465319087308918",
   "title": "Four AI models generating an engine cross section",
   "title_zh": "四款 AI 模型生成发动机剖面图对比",
@@ -6092,7 +6019,7 @@
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2124892615946678458/video.mp4",
   "promptShared": true,
   "promptText": "Gemini 4 Neon is crazy good.\n\nI set it to Xhigh and asked for a video about Jensen huang’s comeback. That was the whole prompt.\n\n30 mins later, I had this clip. It used just 3% of my 5 hr limit.",
-  "featured": 7,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2124892615946678458/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2124892615946678458"
  },
@@ -7258,6 +7185,43 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2127700121794359434"
  },
  {
+  "id": "2127708126736740509",
+  "title": "A 3D arm muscle simulator in Three.js",
+  "title_zh": "基于 Three.js 的手臂肌肉 3D 模拟器",
+  "category": "3d-scene",
+  "author": {
+   "handle": "DaysHakuba",
+   "name": "🐬 清水智|GEG Hakuba|Canvassador|FWT|EdTech|"
+  },
+  "postUrl": "https://x.com/DaysHakuba/status/2127708126736740509",
+  "createdAt": "2026-12-01T10:15:22.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2127708126736740509/video.mp4",
+  "promptShared": true,
+  "promptText": "#Gemini4 で作るシュミレーター\n4年理科「人の体のつくりと運動（3D腕の筋肉の収縮・弛緩と骨・腱の連動メカニズム）」\n\n#プロンプト\nあなたは小学校理科教育に精通したシニアフロントエンドエンジニア兼3Dグラフィックス・スペシャリストです。\n小学校4年生理科「人の体のつくりと運動」の単元で、児童が1人1台端末（Chromebook等）を使って「腕を曲げ伸ばしするときの骨・関節・筋肉・けんの立体的なつながり」「内側の筋肉（ちからこぶ側）と外側の筋肉がペアで交互に『ちぢむ（太く短くなる）』『ゆるむ（細長くなる）』しくみ」「筋肉は引く力しか出せないこと」を直感的に探究できる、Three.jsを用いた高品質な3D腕・筋肉シミュレーターをHTML/CSS/JavaScript（単一ファイル完結）で作成してください。\n\n【対象】小学校4年生児童\n【技術仕様】\n- Three.js（r128安定版）: https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js\n- OrbitControls: https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js\n- WebGLRenderer（antialias: true、devicePixelRatio最適化、shadowMap.enabled = true）。\n- 半透明に切り替え可能な腕の皮膚シルエット（MeshPhysicalMaterial: transmission: 0.75, opacity切り替え）、象牙色の立体骨（上腕骨・前腕の2本の骨・手骨）、白い腱、ボリュームが滑らかに変形する立体筋肉メッシュ。\n- 外部画像不使用、Three.js標準ジオメトリとプロシージャルマテリアルのみで完結。\n\n【3Dモデル・視覚表現】\n1. 3D人間の右腕モデル（肩〜手先）:\n   - 【骨格】: 肩甲骨の一部、上腕骨（太い1本）、肘の蝶番関節、前腕の2本の骨（橈骨・尺骨）、手のひらと指の骨。\n   - 【内側の筋肉（ちからこぶ側／上腕二頭筋）】＆【外側の筋肉（裏側／上腕三頭筋）】:\n     * 筋肉の両端が白い「けん」になって関節をまたぎ、前腕の骨に結びついている。\n     * 腕の曲げ角度（0°〜140°）に応じて、筋肉のメッシュがリアルタイムにスケール変形（体積一定：長さが縮むと太さがグッと太く膨らみ、伸びると細長くなる！）。\n2. 色分け＆力の矢印ガイド（ちぢむ＝赤・引く力 / ゆるむ＝青）:\n   - 「はたらきを色でみる」ONにすると:\n     * 腕を曲げる動作中: 内側の筋肉が赤く光って太く縮み、「骨を引っぱる白い矢印」がけんの上に出現！一方、外側の筋肉は青色で細長くリラックス。\n     * 腕を伸ばす動作中: 外側の筋肉が赤く光って縮み、肘の後ろの骨を引っ張って腕を伸ばす！一方、内側の筋肉は青色でリラックス。\n3. ダンベル（おもりを持ち上げる）負荷テスト:\n   - 「ダンベル（1kg / 5kg）を持つ」トグルをONにすると、手首に立体ダンベルが出現！より強い力で支えるため、ちからこぶの筋肉がさらに大きく赤く盛り上がるリアルな演出！\n\n【操作ロジック＆UI/UX】\n- ヘッダー: タイトル「ちからこぶのひみつ！3Dうでの筋肉シミュレーター」\n- 右側パネル: 現在の肘の角度（°）、内側の筋肉の状態（「ちぢんで太い」「ゆるんで細い」）、外側の筋肉の状態、かたさメーター。\n- カメラ視点プリセットボタン: 「腕全体3Dビュー」「内側（ちからこぶ）ズーム」「外側（うら側）ズーム」「ひじ関節・けん接続ズーム」\n- コントロールパネル:\n  * 「うでをまげる / のばす」スライダー（0° 〜 140°）＆「まげ伸ばし自動アニメ」ボタン。\n  * 「ひふをすき通らせる（透視）」ON/OFF、「ちぢむ・ゆるむ色分け」ON/OFF、「けん・骨のラベル」ON/OFF、「ダンベルを持つ」トグル、「リセット」ボタン。\n- 全テキストふりがな対応、タッチ操作最適化、「まとめ」ポップアップ（「筋肉は『ちぢむ（引く）』しかできない！」「だから表とウラがペアになっているよ！」）。",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2127708126736740509/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2127708126736740509"
+ },
+ {
+  "id": "2127767288363327835",
+  "title": "A ski simulation game on Mont Blanc terrain",
+  "title_zh": "勃朗峰地形上的滑雪模拟游戏",
+  "category": "game",
+  "author": {
+   "handle": "RagerrrYT",
+   "name": "RagerYT"
+  },
+  "postUrl": "https://x.com/RagerrrYT/status/2127767288363327835",
+  "createdAt": "2026-12-01T14:10:28.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2127767288363327835/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2127767288363327835/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2127767288363327835"
+ },
+ {
   "id": "2127839456808071490",
   "title": "Chrome Dino Remix Game Across Browser Windows",
   "title_zh": "跨浏览器窗口的Chrome小恐龙重制游戏",
@@ -7274,5 +7238,41 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2127839456808071490/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2127839456808071490"
+ },
+ {
+  "id": "2127885936180776963",
+  "title": "Demonstrating automated video editing in Gemini Task",
+  "title_zh": "在 Gemini Task 中演示自动化视频剪辑",
+  "category": "ui-demo",
+  "author": {
+   "handle": "studio_yebisu",
+   "name": "StudioYebisu"
+  },
+  "postUrl": "https://x.com/studio_yebisu/status/2127885936180776963",
+  "createdAt": "2026-12-01T22:01:56.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2127885936180776963/video.mp4",
+  "promptShared": false,
+  "featured": 7,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2127885936180776963/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2127885936180776963"
+ },
+ {
+  "id": "2128130554109321606",
+  "title": "Cartoon golfer animation created for social media",
+  "title_zh": "社交媒体上的卡通高尔夫球手动画",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "hurricodes",
+   "name": "Hurricane"
+  },
+  "postUrl": "https://x.com/hurricodes/status/2128130554109321606",
+  "createdAt": "2026-12-02T14:13:57.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128130554109321606/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128130554109321606/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2128130554109321606"
  }
 ]
