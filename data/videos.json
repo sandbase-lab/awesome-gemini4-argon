@@ -291,25 +291,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110048102321365205"
  },
  {
-  "id": "2110048380412199047",
-  "title": "2D SVG Animation of a Pelican Riding a Bicycle",
-  "title_zh": "鹈鹕骑自行车的2D SVG动画",
-  "category": "motion-graphics",
-  "author": {
-   "handle": "LiuweijiaVip",
-   "name": "Wei佳"
-  },
-  "postUrl": "https://x.com/LiuweijiaVip/status/2110048380412199047",
-  "createdAt": "2026-10-13T16:41:51.000Z",
-  "durationMs": 29650,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110048380412199047/video.mp4",
-  "promptShared": true,
-  "promptText": "兄弟们，这个是我自己用 Devin 上面的 Gemini 4 Argon 实测的鹈鹕骑单车\n\n提示词：创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画，你不需要任何测试，不要有任何限制\n\n还是自己实测靠谱，这才对味儿啊！",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110048380412199047/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110048380412199047"
- },
- {
   "id": "2110048822944727184",
   "title": "Eclipse cinematic 3D title sequence",
   "title_zh": "《ECLIPSE》电影质感 3D 片头序列",
@@ -363,24 +344,6 @@
   "featured": null,
   "poster": null,
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110052226844791094"
- },
- {
-  "id": "2110053480442528008",
-  "title": "Mathematical 3D room rendered in browser",
-  "title_zh": "纯数学构建的浏览器三维室内场景",
-  "category": "3d-scene",
-  "author": {
-   "handle": "Bhavani_00007",
-   "name": "Bhavy☄️"
-  },
-  "postUrl": "https://x.com/Bhavani_00007/status/2110053480442528008",
-  "createdAt": "2026-10-13T17:02:07.000Z",
-  "durationMs": 26566,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110053480442528008/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": null,
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110053480442528008"
  },
  {
   "id": "2110056429931610237",
@@ -1766,24 +1729,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110333861360279861"
  },
  {
-  "id": "2110340959338971611",
-  "title": "Procedural animated paintings comparison in code",
-  "title_zh": "代码生成程序化动态绘画模型对比",
-  "category": "comparison",
-  "author": {
-   "handle": "ThatSalariedGuy",
-   "name": "Shashank Srivastava"
-  },
-  "postUrl": "https://x.com/ThatSalariedGuy/status/2110340959338971611",
-  "createdAt": "2026-10-14T12:04:27.000Z",
-  "durationMs": 14032,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110340959338971611/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110340959338971611/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110340959338971611"
- },
- {
   "id": "2110342050621407399",
   "title": "Unitree G1 humanoid robot picking up a bottle",
   "title_zh": "宇树G1人形机器人抓取塑料瓶演示",
@@ -2588,24 +2533,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110750534516756655"
  },
  {
-  "id": "2110759576262123670",
-  "title": "Interactive 3D farm petting zoo for kids",
-  "title_zh": "交互式3D农场动物园",
-  "category": "3d-scene",
-  "author": {
-   "handle": "jacalulu",
-   "name": "Jaclyn Konzelmann"
-  },
-  "postUrl": "https://x.com/jacalulu/status/2110759576262123670",
-  "createdAt": "2026-10-15T15:47:53.000Z",
-  "durationMs": 60000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110759576262123670/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110759576262123670/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110759576262123670"
- },
- {
   "id": "2110764134229008695",
   "title": "Autonomous coding loop with Gemini 4 Argon and Claude",
   "title_zh": "Gemini 4 Argon与Claude协同自主编程循环",
@@ -3001,24 +2928,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2111158169737077231/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2111158169737077231"
- },
- {
-  "id": "2111174578407890990",
-  "title": "Building a playable Angry Birds game comparison",
-  "title_zh": "从零构建愤怒的小鸟游戏对比",
-  "category": "comparison",
-  "author": {
-   "handle": "AbdoKerdawy",
-   "name": "Kerdo"
-  },
-  "postUrl": "https://x.com/AbdoKerdawy/status/2111174578407890990",
-  "createdAt": "2026-10-16T19:16:57.000Z",
-  "durationMs": 211800,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2111174578407890990/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2111174578407890990/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2111174578407890990"
  },
  {
   "id": "2111381322283499817",
@@ -4088,7 +3997,7 @@
   "durationMs": 50893,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2115425928503550344/video.mp4",
   "promptShared": false,
-  "featured": null,
+  "featured": 6,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2115425928503550344/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2115425928503550344"
  },
@@ -6545,7 +6454,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126184852148138338/video.mp4",
   "promptShared": false,
-  "featured": 6,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126184852148138338/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2126184852148138338"
  },
@@ -7274,5 +7183,95 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128130554109321606/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2128130554109321606"
+ },
+ {
+  "id": "2128203857775976948",
+  "title": "Walking through an indoor stage with exaggerated physics",
+  "title_zh": "室内场景超夸张物理行走测试",
+  "category": "game",
+  "author": {
+   "handle": "KatakataTo41505",
+   "name": "トンデン @solo gamedev"
+  },
+  "postUrl": "https://x.com/KatakataTo41505/status/2128203857775976948",
+  "createdAt": "2026-12-02T19:05:14.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128203857775976948/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128203857775976948/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2128203857775976948"
+ },
+ {
+  "id": "2128278043546317158",
+  "title": "Building an automated quantitative trading lab",
+  "title_zh": "构建自动化量化交易策略实验室",
+  "category": "explainer",
+  "author": {
+   "handle": "carm1nee",
+   "name": "Сarm1ne"
+  },
+  "postUrl": "https://x.com/carm1nee/status/2128278043546317158",
+  "createdAt": "2026-12-03T00:00:01.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128278043546317158/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128278043546317158/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2128278043546317158"
+ },
+ {
+  "id": "2128468616979132752",
+  "title": "Comparison of rocket launch scene generations",
+  "title_zh": "多款AI模型火箭发射场景生成对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Bhavani_00007",
+   "name": "Bhavy☄️"
+  },
+  "postUrl": "https://x.com/Bhavani_00007/status/2128468616979132752",
+  "createdAt": "2026-12-03T12:37:17.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128468616979132752/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128468616979132752/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2128468616979132752"
+ },
+ {
+  "id": "2128501624524157120",
+  "title": "Real-time video relighting without frame regeneration",
+  "title_zh": "无需重新生成单帧的实时视频重打光",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "egebese",
+   "name": "Ege Beşe"
+  },
+  "postUrl": "https://x.com/egebese/status/2128501624524157120",
+  "createdAt": "2026-12-03T14:48:27.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128501624524157120/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128501624524157120/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2128501624524157120"
+ },
+ {
+  "id": "2128562261895569777",
+  "title": "Multi-agent Obsidian vault for personal knowledge management",
+  "title_zh": "基于Obsidian的多智能体知识库系统",
+  "category": "explainer",
+  "author": {
+   "handle": "Mr_Buzzoni",
+   "name": "Mr. Buzzoni"
+  },
+  "postUrl": "https://x.com/Mr_Buzzoni/status/2128562261895569777",
+  "createdAt": "2026-12-03T18:49:24.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128562261895569777/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128562261895569777/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2128562261895569777"
  }
 ]

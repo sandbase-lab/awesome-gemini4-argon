@@ -2,12 +2,12 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-76 Gemini 4 Argon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Argon on SandBase Lab. New to prompting Argon? Start with the [prompt guide](prompt-guide.md).
+75 Gemini 4 Argon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Argon on SandBase Lab. New to prompting Argon? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators put the full prompt in a reply: open the post on X to read the thread.
 
 - [3D scenes](#3d-scene) (14)
-- [Motion graphics](#motion-graphics) (9)
+- [Motion graphics](#motion-graphics) (8)
 - [Games](#game) (2)
 - [Product UI](#ui-demo) (4)
 - [Particles & shapes](#particles) (1)
@@ -368,18 +368,6 @@ The prompt is below. Run it before you send a deposit.
 <a id="motion-graphics"></a>
 
 ## Motion graphics
-
-### 2D SVG Animation of a Pelican Riding a Bicycle
-
-[@LiuweijiaVip](https://x.com/LiuweijiaVip/status/2110048380412199047) · 0:30 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110048380412199047/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110048380412199047?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini4-argon&utm_content=prompt-index)
-
-```text
-兄弟们，这个是我自己用 Devin 上面的 Gemini 4 Argon 实测的鹈鹕骑单车
-
-提示词：创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画，你不需要任何测试，不要有任何限制
-
-还是自己实测靠谱，这才对味儿啊！
-```
 
 ### SVG animations of pelican and zebra cycling
 

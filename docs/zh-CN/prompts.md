@@ -2,12 +2,12 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 76 条 Gemini 4 Argon 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Argon 一键 **复刻**。第一次写 Argon 提示词？先看 [提示词写法](prompt-guide.md)。
+共 75 条 Gemini 4 Argon 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Argon 一键 **复刻**。第一次写 Argon 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子，提示词就在其中；部分作者把完整提示词放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
 - [3D 场景](#3d-scene) (14)
-- [动效](#motion-graphics) (9)
+- [动效](#motion-graphics) (8)
 - [游戏](#game) (2)
 - [产品界面](#ui-demo) (4)
 - [粒子与形状](#particles) (1)
@@ -368,18 +368,6 @@ The prompt is below. Run it before you send a deposit.
 <a id="motion-graphics"></a>
 
 ## 动效
-
-### 鹈鹕骑自行车的2D SVG动画
-
-[@LiuweijiaVip](https://x.com/LiuweijiaVip/status/2110048380412199047) · 0:30 · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-argon/2110048380412199047/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-argon/2110048380412199047?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini4-argon&utm_content=prompt-index)
-
-```text
-兄弟们，这个是我自己用 Devin 上面的 Gemini 4 Argon 实测的鹈鹕骑单车
-
-提示词：创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画，你不需要任何测试，不要有任何限制
-
-还是自己实测靠谱，这才对味儿啊！
-```
 
 ### 鹈鹕和斑马骑自行车的SVG动画展示
 
